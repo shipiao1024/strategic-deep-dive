@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strategic Deep Dive Report</title>
+  <link rel="stylesheet" href="./report.css">
+</head>
+<body>
+  <aside class="toc">
+    <div class="toc__title">Navigation</div>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#overview">Overview</a>
+    <a href="#causal">Causal</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#implementation">Implementation</a>
+    <a href="#appendix">Appendix</a>
+  </aside>
+  <main class="page">
+    <section id="dashboard" class="dashboard">
+      <div class="section-head">
+        <p class="eyebrow">Strategic Deep Dive</p>
+        <h1>Report Title</h1>
+        <p class="intro">Use this dashboard to scan the core conclusion, root problem, risks, and next actions before moving into the layered analysis.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="card-label">Conclusion</span>
+          <p>One-sentence judgment.</p>
+        </article>
+        <article class="card">
+          <span class="card-label">Root Problem</span>
+          <p>The deepest issue driving the current symptoms.</p>
+        </article>
+        <article class="card">
+          <span class="card-label">Decision</span>
+          <p>The primary recommendation.</p>
+        </article>
+        <article class="card risk-card">
+          <span class="card-label">Risk</span>
+          <p>The biggest failure mode or fragile assumption.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="overview" class="layer">
+      <div class="section-head">
+        <p class="eyebrow">Layer 1</p>
+        <h2>Overview</h2>
+      </div>
+      <div class="panel">
+        <p>Explain why the topic matters, what the real problem is, what direction is recommended, and what the cost of inaction looks like.</p>
+      </div>
+    </section>
+
+    <section id="causal" class="layer">
+      <div class="section-head">
+        <p class="eyebrow">Layer 2</p>
+        <h2>Causal Analysis</h2>
+      </div>
+      <div class="panel">
+        <h3>Problem Package</h3>
+        <div class="two-col">
+          <div class="stack">
+            <div class="mini-card"><strong>Discussion Object</strong><span>...</span></div>
+            <div class="mini-card"><strong>Objective Function</strong><span>...</span></div>
+            <div class="mini-card"><strong>Current Symptoms</strong><span>...</span></div>
+          </div>
+          <div class="stack">
+            <div class="mini-card"><strong>Constraints</strong><span>...</span></div>
+            <div class="mini-card"><strong>Assumptions</strong><span>...</span></div>
+            <div class="mini-card"><strong>Decision Context</strong><span>...</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Root-Problem Tree</h3>
+        <div class="tree">
+          <div class="tree-node">Symptom Cluster</div>
+          <div class="tree-arrow">↓</div>
+          <div class="tree-node accent">Root Problem</div>
+          <div class="tree-arrow">↓</div>
+          <div class="tree-node">Mechanism</div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Forward Causal Chain</h3>
+        <div class="chain">
+          <div class="chain-step">Root Problem</div>
+          <div class="chain-step">Mechanism</div>
+          <div class="chain-step">Direct Symptoms</div>
+          <div class="chain-step">Second-Order Effects</div>
+          <div class="chain-step">Strategic Consequence</div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Counter-Chain</h3>
+        <div class="counter-card">
+          <p>Document the strongest competing explanation, the fragile premise, and the condition that would reverse the main conclusion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture" class="layer">
+      <div class="section-head">
+        <p class="eyebrow">Layer 3</p>
+        <h2>Architecture</h2>
+      </div>
+      <div class="panel">
+        <p>Capture boundaries, core modules, bottlenecks, and the recommended evolution path.</p>
+      </div>
+    </section>
+
+    <section id="implementation" class="layer">
+      <div class="section-head">
+        <p class="eyebrow">Layer 4</p>
+        <h2>Implementation</h2>
+      </div>
+      <div class="panel">
+        <table class="roadmap">
+          <thead>
+            <tr>
+              <th>Phase</th>
+              <th>Goal</th>
+              <th>Action</th>
+              <th>Risk</th>
+              <th>Validation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Phase 1</td>
+              <td>...</td>
+              <td>...</td>
+              <td>...</td>
+              <td>...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="appendix" class="layer">
+      <div class="section-head">
+        <p class="eyebrow">Layer 5</p>
+        <h2>Evidence and Appendix</h2>
+      </div>
+      <div class="panel">
+        <div class="tag-row">
+          <span class="tag fact">Fact</span>
+          <span class="tag inference">Inference</span>
+          <span class="tag assumption">Assumption</span>
+          <span class="tag gap">Gap</span>
+        </div>
+        <p>Use this section for evidence tables, supporting notes, terminology, and references.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

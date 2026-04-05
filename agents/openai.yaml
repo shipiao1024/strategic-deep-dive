@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strategic Deep Dive"
+  short_description: "Hypothesis-driven strategic research and reasoning"
+  default_prompt: "Use $strategic-deep-dive to handle complex strategic topics through staged reasoning and research. Start by identifying the current state, clarifying the user's real problem, and surfacing framing risks before converging. When external reality matters, form hypotheses before research and use sourced findings to update conclusions. Maintain a dependency ledger and reasoning map, stress-test major conclusions with scenarios, and do not generate a final report until report gating conditions are satisfied. If gating is not satisfied, return a state summary with gaps and next actions instead of packaging a report."

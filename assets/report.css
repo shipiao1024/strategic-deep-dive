@@ -1,0 +1,297 @@
+:root {
+  --bg: #f6f4ee;
+  --panel: #fffdfa;
+  --ink: #1f2a30;
+  --muted: #5f6b73;
+  --accent: #234b5c;
+  --risk: #9a4d3a;
+  --ok: #486b4a;
+  --line: #d9d2c7;
+  --shadow: 0 18px 48px rgba(31, 42, 48, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: linear-gradient(180deg, #f8f6f1 0%, #f2eee6 100%);
+  color: var(--ink);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.toc {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+  width: 220px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(255, 253, 250, 0.86);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow);
+}
+
+.toc__title {
+  margin-bottom: 14px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.toc a {
+  display: block;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.page {
+  width: min(1080px, calc(100% - 340px));
+  margin-left: auto;
+  padding: 40px 32px 72px;
+}
+
+.dashboard,
+.layer {
+  margin-bottom: 28px;
+  padding: 32px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.section-head {
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 12px;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(32px, 5vw, 48px);
+}
+
+h2 {
+  font-size: 28px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+p {
+  margin: 0;
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+.intro {
+  max-width: 760px;
+  color: var(--muted);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card,
+.panel,
+.mini-card,
+.counter-card {
+  border: 1px solid var(--line);
+  background: #fffcf7;
+  border-radius: 20px;
+}
+
+.card {
+  min-height: 160px;
+  padding: 20px;
+}
+
+.card-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.risk-card {
+  border-color: rgba(154, 77, 58, 0.28);
+}
+
+.panel {
+  padding: 22px;
+  margin-bottom: 16px;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.stack {
+  display: grid;
+  gap: 12px;
+}
+
+.mini-card {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+}
+
+.mini-card span {
+  color: var(--muted);
+}
+
+.tree {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+}
+
+.tree-node {
+  min-width: 220px;
+  padding: 14px 18px;
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.tree-node.accent {
+  border-color: rgba(35, 75, 92, 0.3);
+  background: rgba(35, 75, 92, 0.08);
+}
+
+.tree-arrow {
+  color: var(--muted);
+}
+
+.chain {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.chain-step {
+  padding: 14px 12px;
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.counter-card {
+  padding: 18px;
+  border-color: rgba(154, 77, 58, 0.28);
+  background: rgba(154, 77, 58, 0.05);
+}
+
+.roadmap {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+.roadmap th,
+.roadmap td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.roadmap th {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.fact {
+  background: rgba(72, 107, 74, 0.12);
+  color: var(--ok);
+}
+
+.inference {
+  background: rgba(35, 75, 92, 0.12);
+  color: var(--accent);
+}
+
+.assumption {
+  background: rgba(172, 133, 52, 0.14);
+  color: #8c6610;
+}
+
+.gap {
+  background: rgba(154, 77, 58, 0.12);
+  color: var(--risk);
+}
+
+@media (max-width: 1024px) {
+  .toc {
+    position: static;
+    width: auto;
+    margin: 20px;
+  }
+
+  .page {
+    width: auto;
+    margin: 0;
+    padding: 0 20px 40px;
+  }
+
+  .card-grid,
+  .two-col,
+  .chain {
+    grid-template-columns: 1fr;
+  }
+}
